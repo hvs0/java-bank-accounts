@@ -26,4 +26,4 @@ java -cp out Main
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+No license is granted. All rights are reserved by the author.
