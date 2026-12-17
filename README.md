@@ -1,6 +1,6 @@
 # Java Bank Accounts
 
-A small console program that models a bank account: deposits, withdrawals,
+A small Swing desktop program that models a bank account: deposits, withdrawals,
 balance checks and a transaction history.
 
 - Money is stored as `BigDecimal`, so amounts are exact.
@@ -22,7 +22,7 @@ java -cp out Main
 ## Files
 
 - `src/BankAccount.java`: the account model and its rules.
-- `src/Main.java`: the console menu.
+- `src/Main.java`: the Swing window.
 
 ## License
 
